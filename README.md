@@ -27,13 +27,6 @@
 | **[Parkinson's Oscillations](https://github.com/emmatekulova/Controlling-oscillations-in-Parkinson-s-disease)** | Analysis and control of oscillations in Parkinson's disease models. Uni project. | `Jupyter` |
 | **[water_plants](https://github.com/emmatekulova/water_plants)** | Having fun :D | `Shell` |
 
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=emmatekulova&show_icons=true&theme=minimal" alt="Emma's Github Stats" />
-</p>
 
 ---
 
